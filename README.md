@@ -136,6 +136,3 @@ L'intégration de données institutionnelles observées permettrait d'approfondi
 **Date de réalisation :** juillet 2026.
 
 ---
-
-*Projet académique — FDS-UEH | FRST | 2026*
-émique réalisé, en cours de révision technique et de préparation pour publication sur GitHub.
