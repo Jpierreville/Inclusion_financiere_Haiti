@@ -121,7 +121,7 @@ L'intégration de données institutionnelles observées permettrait d'approfondi
 
 ## 11. Auteurs et encadrement
 
-**Projet académique collectif — Groupe G9**
+**Projet académique collectif — Groupe G8**
 
 - Fabrice HERARD — Coordonnateur
 - Jameson PIERREVILLE
