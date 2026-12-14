@@ -107,39 +107,6 @@ Inclusion_financiere_Haiti/
 └── requirements.txt
 ```
 
-## 8. Installation et exécution
-
-Cloner le dépôt et créer un environnement virtuel :
-
-```bash
-git clone https://github.com/Jpierreville/Inclusion_financiere_Haiti.git
-cd Inclusion_financiere_Haiti
-python -m venv .venv
-```
-
-Activer l'environnement sous Windows PowerShell :
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-Sous Linux ou macOS :
-
-```bash
-source .venv/bin/activate
-```
-
-Installer les dépendances et lancer Jupyter Notebook :
-
-```bash
-python -m pip install -r requirements.txt
-jupyter notebook
-```
-
-Ouvrir le notebook disponible dans le dossier `notebooks/`.
-
-**Note :** les chemins d'accès aux données doivent être adaptés à l'architecture du dépôt. La reproductibilité intégrale dans un nouvel environnement reste à valider.
-
 ## 9. Documentation
 
 - [Notebook d'analyse](notebooks/)
